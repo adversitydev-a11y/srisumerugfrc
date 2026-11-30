@@ -82,13 +82,13 @@ const ROUTES = [
   {
     path: "projects/bougainville",
     canonical: `${SITE_URL}/projects/bougainville`,
-    title: "Parva Bougainville Architectural Project | Sri Sumeru GFRC & FRP",
+    title: "Purva Bougainville Architectural Project | Sri Sumeru GFRC & FRP",
     description:
-      "Explore the Parva Bougainville architectural project featuring decorative arches, classical columns, ornamental mouldings, and refined exterior detailing.",
+      "Explore the Purva Bougainville architectural project featuring decorative arches, classical columns, ornamental mouldings, and refined exterior detailing.",
     breadcrumbs: [
       { name: "Home", item: `${SITE_URL}/` },
       { name: "Projects", item: `${SITE_URL}/projects` },
-      { name: "Parva Bougainville", item: `${SITE_URL}/projects/bougainville` },
+      { name: "Purva Bougainville", item: `${SITE_URL}/projects/bougainville` },
     ],
   },
   {
